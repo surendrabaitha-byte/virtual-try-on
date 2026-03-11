@@ -18,7 +18,7 @@ console.log("Deepar version: " + deepar.version);
   // Here we define the order of effect files.
   const effectList = [
     "effects/rayman_glasses.deepar",
-    "effects/viking_helmet.deepar",
+    "effects/ray-ban-wayfarer.deepar",
     "effects/MakeupLook.deepar",
     "effects/Split_View_Look.deepar",
     "effects/flower_face.deepar",
