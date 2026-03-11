@@ -11,13 +11,13 @@ console.log("Deepar version: " + deepar.version);
   const previewElement = document.getElementById("ar-screen");
 
   // trigger loading progress bar animation
-  const loadingProgressBar = document.getElementById("loading-progress-bar");
-  loadingProgressBar.style.width = "100%";
+  // const loadingProgressBar = document.getElementById("loading-progress-bar");
+  // loadingProgressBar.style.width = "100%";
 
   // All the effects are in the public/effects folder.
   // Here we define the order of effect files.
   const effectList = [
-    "effects/ray-ban-wayfarer.deepar",
+    "effects/rayman_glasses.deepar",
     "effects/viking_helmet.deepar",
     "effects/MakeupLook.deepar",
     "effects/Split_View_Look.deepar",
@@ -39,7 +39,7 @@ console.log("Deepar version: " + deepar.version);
   // Initialize DeepAR with an effect file.
   try {
     deepAR = await deepar.initialize({
-      licenseKey: "your_license_key_goes_here",
+      licenseKey: "ae2e143dc86cad5242c0bd47dc55997451d83543dc60a624d99644ed885ebed7ff0935a8bd7d6e54",
       previewElement,
       effect: effectList[0],
       // Removing the rootPath option will make DeepAR load the resources from the JSdelivr CDN,
